@@ -64,7 +64,7 @@ AutoPredict/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone git clone https://github.com/vaishnavi1607-byte/Automobile_Predict.git
 ```
 
 ### 2. Navigate to the project folder
